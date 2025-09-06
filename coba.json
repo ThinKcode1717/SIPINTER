@@ -1,0 +1,13 @@
+[
+    {
+        "id" : 1,
+        "kode_buku" : "PP0001",
+        "judul" : "Politik",
+        "Pengarang" : "-",
+        "Penerbit" : "Badan Hukum Militer",
+        "tahun_terbit" : "2016",
+        "stock" : 10,
+        "rusak" : 0,
+        "status" : "In Stock"
+    }
+]
